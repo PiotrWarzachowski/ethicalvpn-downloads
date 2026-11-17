@@ -21,6 +21,8 @@ Please read [how sharing works](https://ethicalvpn.app/how-it-works/) before ins
 
 **Available in [AppImageHub](https://appimage.github.io/EthicalVPN/)** for Linux. WinGet submission has passed automated validation and the contributor-agreement check, and is awaiting moderator review; no WinGet install command is available yet.
 
+> **Windows users on 0.2.0:** if *Agree and continue* did nothing, install [0.2.1](https://github.com/PiotrWarzachowski/ethicalvpn-downloads/releases/tag/v0.2.1), which fixes it.
+
 ## Four locations
 
 | Country | City |
@@ -36,7 +38,7 @@ EthicalVPN changes your system-wide VPN connection. It does not supply separate 
 
 The [download page](https://ethicalvpn.app/downloads/?utm_source=github&utm_medium=referral&utm_campaign=free_desktop_20261108&utm_content=readme) includes installation instructions and current files.
 
-GitHub mirrors of the same 0.2.0 files: [Windows x64 installer](https://github.com/PiotrWarzachowski/ethicalvpn-downloads/releases/download/v0.2.0/ethicalvpn-windows-x64-setup-0.2.0.exe) · [Linux x64 AppImage](https://github.com/PiotrWarzachowski/ethicalvpn-downloads/releases/download/v0.2.0/ethicalvpn-linux-x64-0.2.0.AppImage). Other formats and architectures are available on the website.
+GitHub mirrors: [Windows x64 installer 0.2.1](https://github.com/PiotrWarzachowski/ethicalvpn-downloads/releases/download/v0.2.1/ethicalvpn-windows-x64-setup-0.2.1.exe) · [Linux x64 AppImage 0.2.0](https://github.com/PiotrWarzachowski/ethicalvpn-downloads/releases/download/v0.2.0/ethicalvpn-linux-x64-0.2.0.AppImage). Other formats and architectures are available on the website.
 
 | System | Architecture | Formats |
 | --- | --- | --- |
@@ -44,7 +46,7 @@ GitHub mirrors of the same 0.2.0 files: [Windows x64 installer](https://github.c
 | macOS | Apple Silicon or Intel | PKG installer |
 | Linux | x64 or ARM64 | DEB, RPM, AppImage, Arch package, archive |
 
-The current release is **0.2.0**. Windows binaries do not have a publisher code-signing certificate. macOS builds use ad-hoc signing and are not Apple-notarized. Operating systems may show publisher or verification warnings; this page does not imply certification by Microsoft or Apple.
+Current releases: **Windows 0.2.1**, macOS and Linux **0.2.0**. Windows binaries do not have a publisher code-signing certificate. macOS builds use ad-hoc signing and are not Apple-notarized. Operating systems may show publisher or verification warnings; this page does not imply certification by Microsoft or Apple.
 
 SHA-256 checksums and the download manifest are included in this repository and the release notes. A checksum verifies that a downloaded file matches the published release; it is not a security audit or a publisher signature.
 
